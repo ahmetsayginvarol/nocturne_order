@@ -6,7 +6,7 @@ import { useOrders } from '@/hooks/useOrders'
 import { getVenues } from '@/lib/api'
 import { todayIso } from '@/lib/utils'
 import type { Venue, TimeSlot, GalleySection } from '@/types'
-import { Flag, MessageSquare } from 'lucide-react'
+import { Flag } from 'lucide-react'
 
 const TIMESLOTS: TimeSlot[] = ['Breakfast', 'Lunch', 'Dinner']
 const SECTIONS: GalleySection[] = ['Hot', 'Cold', 'Pastry']

@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react'
-import { getVoyages, createVoyage, updateAppConfig, uploadGuestCsv, callArchiveVoyage } from '@/lib/api'
+import { getVoyages, createVoyage, updateAppConfig, uploadGuestCsv } from '@/lib/api'
 import { useAppConfig } from '@/hooks/useAppConfig'
 import type { Voyage } from '@/types'
 import { Ship, Upload } from 'lucide-react'

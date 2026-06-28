@@ -1,12 +1,10 @@
 import { useEffect, useState, useCallback } from 'react'
-import { format } from 'date-fns'
-import { serverTimestamp } from 'firebase/firestore'
 import { useAuth } from '@/context/AuthContext'
 import { useAppConfig } from '@/hooks/useAppConfig'
 import { useOrders } from '@/hooks/useOrders'
-import { getVenues, getAllergies, getGuests, createPreorder, updatePreorder, deletePreorder } from '@/lib/api'
+import { getVenues, getAllergies, getGuests, createPreorder } from '@/lib/api'
 import { todayIso } from '@/lib/utils'
-import type { Venue, Allergy, Guest, Preorder, TimeSlot, GalleySection } from '@/types'
+import type { Venue, Allergy, Guest, TimeSlot, GalleySection } from '@/types'
 import { Plus, Trash2, Send, Star } from 'lucide-react'
 
 const TIMESLOTS: TimeSlot[] = ['Breakfast', 'Lunch', 'Dinner']

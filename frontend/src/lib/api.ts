@@ -9,7 +9,6 @@ import {
   query,
   where,
   serverTimestamp,
-  writeBatch,
 } from 'firebase/firestore'
 import { httpsCallable } from 'firebase/functions'
 import { ref, uploadBytes } from 'firebase/storage'
